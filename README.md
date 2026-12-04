@@ -36,3 +36,99 @@
 
 <p>
   <code>Javascript</code> <code>playwright</code> <code>postman</code> <code>github workflow</code>
+</p>
+
+
+
+<h2>🧠 Skills & Expertise</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Domain</th>
+      <th>Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Cloud</strong></td>
+      <td>AWS (EC2, ECS, VPC, IAM)</td>
+    </tr>
+    <tr>
+      <td><strong>CI/CD</strong></td>
+      <td>Jenkins, GitHub Actions</td>
+    </tr>
+    <tr>
+      <td><strong>Containers & Orchestration</strong></td>
+      <td>Docker, Docker Compose</td>
+    </tr>
+    <tr>
+      <td><strong>Scripting & Languages</strong></td>
+      <td>Python, Bash, PowerShell, Node.js, TypeScript</td>
+    </tr>
+    <tr>
+      <td><strong>Web & Databases</strong></td>
+      <td>Nginx, PostgreSQL, MySQL, DynamoDB</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<h2>🛠️ Tech Stack</h2>
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+</p>
+
+
+
+<h2>📊 What I'm Currently Working On</h2>
+
+<ul>
+  <li>Appium mobile application testing</li>
+  <li>Automating CI/CD <strong>Jenkins pipelines</strong></li>
+  <li>Perfomance and load testing using Jmeter</li>
+</ul>
+
+<hr>
+
+<h2>🌱 Learning & Improving</h2>
+
+<ul>
+  <li>Optimized POM TS test scripting on playwright</li>
+  <li>AI assisted code debugging and testing</li>
+</ul>
+
+<hr>
+
+<h2>🤝 Connect With Me</h2>
+
+<p>
+  <a href="https://linkedin.com/in/akib-ahmed-b49399286/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/akib1902">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://your-portfolio.com">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.facebook.com/Akibism">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <br>
+  <a href="mailto:ahmed22205101902@diu.edu.bd">
+    <img src="https://img.shields.io/badge/Email-ahmed22205101902@diu.edu.bd-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
