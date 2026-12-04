@@ -37,6 +37,15 @@
 <p>
   <code>Javascript</code> <code>playwright</code> <code>postman</code> <code>github workflow</code>
 </p>
+<h3><a href="https://github.com/akib1902/shouvikofficial/web-engineering-project.git">DIUGym website</a></h3>
+
+<p>
+worked on DiuGym, a gym website built as a web engineering project. after taking interview with diu GYM master we built this relaiable site 
+</p>
+
+<p>
+  <code>Php</code> <code>CSS</code> <code>JavaScript</code> <code>github</code>
+</p>
 
 
 
