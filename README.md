@@ -52,7 +52,7 @@
   <tbody>
     <tr>
       <td><strong>Web</strong></td>
-      <td>AWS (HTML, CSS, tailwindCss, chadcn)</td>
+      <td>HTML, CSS, tailwindCss, chadcn</td>
     </tr>
     <tr>
       <td><strong>Testing & QA</strong></td>
