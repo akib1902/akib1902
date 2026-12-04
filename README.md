@@ -22,8 +22,17 @@
 <h3><a href="https://github.com/akib1902/OWASP_juice_shop_automation.git">Owasp juice shop ui & api-automation-TS</a></h3>
 
 <p>
-  after testing the UI and the API manually, this project is then automated using modern testing tool playwright. the test cases are well planned and this project is made wtih UI and API hybrid way in POM(page object model) structure in typescript. using ZOD for schema validation.
+  after testing the UI and the API manually, this project is then automated using modern testing tool playwright. the test cases are well planned and this project is made with UI and API hybrid way in POM(page object model) structure in typescript. using ZOD for schema validation.
 </p>
 
 <p>
   <code>Typescript</code> <code>playwright</code> <code>postman</code> <code>Owasp ZAP</code> <code>ZOD</code> <code>github workflow</code>
+
+<h3><a href="https://github.com/akib1902/swagQA_automation.git">swag qa automation</a></h3>
+
+<p>
+  saucedemo application UI/API testing. smoke @test script writing on js and POM 
+</p>
+
+<p>
+  <code>Javascript</code> <code>playwright</code> <code>postman</code> <code>Owasp ZAP</code> <code>ZOD</code> <code>github workflow</code>
