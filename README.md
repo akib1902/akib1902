@@ -35,4 +35,4 @@
 </p>
 
 <p>
-  <code>Javascript</code> <code>playwright</code> <code>postman</code> <code>Owasp ZAP</code> <code>ZOD</code> <code>github workflow</code>
+  <code>Javascript</code> <code>playwright</code> <code>postman</code> <code>github workflow</code>
