@@ -56,7 +56,7 @@
     </tr>
     <tr>
       <td><strong>CI/CD</strong></td>
-      <td>Jenkins, GitHub Actions</td>
+      <td>GitHub Actions</td>
     </tr>
     <tr>
       <td><strong>Containers & Orchestration</strong></td>
@@ -68,7 +68,7 @@
     </tr>
     <tr>
       <td><strong>Web & Databases</strong></td>
-      <td>Nginx, PostgreSQL, MySQL, DynamoDB</td>
+      <td>Nginx, PostgreSQL, MySQL</td>
     </tr>
   </tbody>
 </table>
