@@ -8,9 +8,9 @@
 </p>
 
 <p>
-  I design, build, and scale modern applications and infrastructure.<br>
-  From concept to production — I turn complex problems into clean, reliable, automated solutions.<br>
-  Check out my work or connect with me on <a href="https://your-link.com">Your Platform</a>.
+  I automate UI & API, performance, Regression, smoke, security(cross-site-scripting, sql-injection) testing<br>
+  From manual to automation — I turn test cases into clean, POM, automated solutions.<br>
+  Check out my projects or connect with me on <a href="https://www.linkedin.com/in/akib-ahmed-b49399286/">linkedin</a>.
 </p>
 
 </div>
@@ -19,12 +19,11 @@
 
 <h2>Featured Projects</h2>
 
-<h3><a href="https://github.com/your-username/project-repo">Project Title — Tech Stack / Subtitle</a></h3>
+<h3><a href="https://github.com/akib1902/OWASP_juice_shop_automation.git">Owasp juice shop ui & api-automation-TS</a></h3>
 
 <p>
-  Brief description of what the project does, the architecture used, and key problems it solves. Mention major integrations, deployment pipelines, or notable features.
+  after testing the UI and the API manually, this project is then automated using modern testing tool playwright. the test cases are well planned and this project is made wtih UI and API hybrid way in POM(page object model) structure in typescript. using ZOD for schema validation.
 </p>
 
 <p>
-  <code>Tech 1</code> <code>Tech 2</code> <code>Tech 3</code> <code>Tech 4</code> <code>Tech 5</code> <code>Tech 6</code>
-</p>
+  <code>Typescript</code> <code>playwright</code> <code>postman</code> <code>Owasp ZAP</code> <code>ZOD</code> <code>github workflow</code>
