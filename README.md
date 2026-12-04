@@ -51,8 +51,16 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>Cloud</strong></td>
-      <td>AWS (EC2, ECS, VPC, IAM)</td>
+      <td><strong>Web</strong></td>
+      <td>AWS (HTML, CSS, tailwindCss, chadcn)</td>
+    </tr>
+    <tr>
+      <td><strong>Testing & QA</strong></td>
+      <td>Playwright, Postman, OWASP ZAP, API testing, test automation, test management, XSS, SQL injection</td>
+    </tr>
+    <tr>
+      <td><strong>vertual machine</strong></td>
+      <td>Oracle virtual machine, Ubontu, Kali linux</td>
     </tr>
     <tr>
       <td><strong>CI/CD</strong></td>
@@ -64,11 +72,15 @@
     </tr>
     <tr>
       <td><strong>Scripting & Languages</strong></td>
-      <td>Python, Bash, PowerShell, Node.js, TypeScript</td>
+      <td>Python, Bash, PowerShell, Node.js, TypeScript, C</td>
     </tr>
     <tr>
-      <td><strong>Web & Databases</strong></td>
+      <td><strong>Databases</strong></td>
       <td>Nginx, PostgreSQL, MySQL</td>
+    </tr>
+    <tr>
+      <td><strong>Cloud</strong></td>
+      <td>AWS (EC2, ECS, VPC, IAM)</td>
     </tr>
   </tbody>
 </table>
