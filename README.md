@@ -9,7 +9,7 @@
 
 <p>
   I automate UI & API, performance, Regression, smoke, security(cross-site-scripting, sql-injection) testing<br>
-  From manual to automation — I turn test cases into clean, POM, automated solutions.<br>
+  From manual to automation — I turn test cases into clean, Scalable POM, automated solutions.<br>
   Check out my projects or connect with me on <a href="https://www.linkedin.com/in/akib-ahmed-b49399286/">linkedin</a>.
 </p>
 
