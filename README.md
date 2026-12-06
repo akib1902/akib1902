@@ -142,7 +142,7 @@ worked on DiuGym, a gym website built as a web engineering project. after taking
   <a href="https://github.com/akib1902">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://your-portfolio.com">
+  <a href="https://akibahmed.me">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.facebook.com/Akibism">
